@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0190/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0190/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清明堂玄丹真經
+  date: '2015-08-29 02:59:45.624407'
+  source:
+    repository: kanripo
+    path: KR5g0190
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0190_000-ZTDZ.yaml, hash: 'sha256:17910ad18864cf6e228dbdb788c26214c74a9ddff8aefb77ffc6186f7dcef615'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0190_000-ZTDZ.markers.yaml, hash: 'sha256:50eccb5e2b68fe25d6a5b5217dde43cadcc9dd265640a5d5a68548003031ca50'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0190_SJB_000-340080a
+    span:
+    - body
+    - 0
+    - 1137
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:8b46f862fda464172902dbf63c0ebe1db76227334bb4ddb5445575e748fd4d63
